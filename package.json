@@ -1,0 +1,29 @@
+{
+  "name": "@stemjson/runtime-web",
+  "description": "StemRuntime for Web: renders StemJSON modules natively in the browser as DOM.",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://github.com/vkrychun/stem-runtime-web#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vkrychun/stem-runtime-web.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vkrychun/stem-runtime-web/issues"
+  },
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts"
+    },
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md",
+    "NOTICE",
+    "THIRD_PARTY_LICENSES"
+  ],
+  "version": "1.2.0"
+}
