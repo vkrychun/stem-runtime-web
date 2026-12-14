@@ -2,6 +2,12 @@
 
 All notable changes are listed here. The format follows Keep a Changelog, and versions follow Semantic Versioning.
 
+## [1.2.1] - 2026-12-14
+
+### Changed
+
+- README rewritten, technical guide moved to GUIDE.md, no runtime change.
+
 ## [1.2.0] - 2026-12-12
 
 ### Added
